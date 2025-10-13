@@ -1,0 +1,1 @@
+my $log_file = q{/workspace/logs/app.log}; my $count = 0; open(my $fh_read, "<", $log_file) or die "Could not open $log_file: $!"; while (my $line = <$fh_read>) { chomp $line; if ($line =~ /ERROR/) { $count++; } } close($fh_read); print "Total ERRORs found: $count\n";

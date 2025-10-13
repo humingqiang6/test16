@@ -1,18 +1,14 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.class
-*.pyc
-__pycache__/
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+lib/
+target/
+build/
 
 # Logs and temp files
 *.log
@@ -23,20 +19,51 @@ venv/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
 dist/
 build/
-target/
-.gradle/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# C/C++
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
 # Compressed files
 *.zip

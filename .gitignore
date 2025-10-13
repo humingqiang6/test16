@@ -1,15 +1,92 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+# Verilog/VHDL build artifacts
+*.vcd
+*.fst
+*.ghw
+*.vvp
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.bin
+*.hex
+*.bit
+*.svf
+*.xsvf
+*.pcf
+*.pad
+*.sdf
+*.spef
+*.vcd~
+*.fst~
+*.ghw~
+
+# Simulation and synthesis tool outputs
+sim/
+sim_*/
+work/
+work_*/
+lib/
+lib_*/
+*.log
+*.jou
+*.pb
+*.str
+*.drc
+*.rpt
+*.twr
+*.prm
+*.mrp
+*.ngc
+*.ngd
+*.ncf
+*.pcf
+*.pad
+*.sdf
+*.spef
+*.ucf
+*.ut
+*.ut~
+*.tmp
+*.tmp~
+
+# Common build artifacts
+build/
+dist/
+target/
+*.so
+*.dll
+*.exe
+*.a
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```

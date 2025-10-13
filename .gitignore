@@ -1,24 +1,5 @@
-```
-#Temp files
-*.tmp
-*.temp
-*.erl
+(binary_classifier_8921.py is a source file, so no ignores needed)
 
-#Logs
-*.log
+```python
 
-#Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Environment
-.env
-.env.local
-*.env.*
 ```

@@ -1,24 +1,32 @@
 ```
-#Temp files
-*.tmp
-*.temp
-*.erl
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-#Logs
+# Dependencies
+*.jar
+lib/
+target/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-#Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-#System files
+# System files
 .DS_Store
 Thumbs.db
-
-#Environment
-.env
-.env.local
-*.env.*
 ```

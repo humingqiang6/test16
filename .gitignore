@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'connect_db_3421.php' is a source code file that should be tracked in version control.
+Nothing needs to be added to .gitignore for this change list. The added file `backup_script.sh` is a source code file that should be tracked in version control.

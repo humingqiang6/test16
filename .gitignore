@@ -1,18 +1,5 @@
-```
-# VBA/Office files
-*.tmp
-*.log
-*.bak
-*.~*
-*.cache
+(postgres_connector_12345.py is a source file, so no ignores needed)
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-*.log
+```python
 
-# System files
-.DS_Store
-Thumbs.db
 ```

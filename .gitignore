@@ -1,3 +1,24 @@
-(go_concurrent_print_8910.go is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.scala_bak
+*.sc_bak
 
-Nothing to output.
+# Dependencies
+lib_managed/
+project/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# System
+.DS_Store
+Thumbs.db
+```

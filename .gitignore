@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file `server_config.json` is a configuration file that should typically be tracked in version control.
+```
+# R-specific files
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+
+# Compiled and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```

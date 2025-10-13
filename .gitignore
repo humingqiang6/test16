@@ -1,11 +1,14 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -15,25 +18,28 @@ vendor/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Go-specific
-*.a
-*.so
-*.dylib
-*.exe
-*.dll
-*.obj
-*.out
-*.test
-*.prof
-.cover
-coverage.out
-profile.out
-go.sum
-go.mod
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

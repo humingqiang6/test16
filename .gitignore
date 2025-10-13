@@ -1,38 +1,34 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
 *.tmp
-
-# Simulation and build directories
-sim/
-build/
-target/
-
-# Editor/IDE files
-.vscode/
-.idea/
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and test results
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
 coverage/
 htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
 
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```

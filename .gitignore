@@ -1,32 +1,26 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Julia-specific compiled files
+*.ji
+*.so
+*.cache
 
-# Dependencies
-vendor/
+# Julia installation directory
+julia-*/
+julia.tar.gz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Julia test files
+julia-*/test/**
+!julia-*/test/**/*.jl
 
-# Environment
-.env
-.env.local
-.env.*
+# Julia stdlib artifacts (keeping source files)
+julia-*/stdlib/v1.10/**/compiled/
+julia-*/stdlib/v1.10/**/deps/build.jl
+julia-*/stdlib/v1.10/**/Manifest.toml
 
-# Editors
-.vscode/
-.idea/
+# Julia base and system files
+julia-*/share/julia/base.cache
+julia-*/share/julia/julia-config.jl
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Go-specific
-*.test
-*.prof
+# Temporary Julia files
+*.tar.gz
 ```

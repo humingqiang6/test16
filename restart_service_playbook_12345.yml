@@ -1,0 +1,24 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('some_default_service') }}"
+        state: restarted
+      notify: "Restarted {{ service_name | default('some_default_service') }}"
+
+    - name: Reload systemd daemon
+      systemd:
+        daemon_reload: yes
+      notify: "Reloaded systemd daemon"
+
+  handlers:
+    - name: Restarted some_default_service
+      debug:
+        msg: "The service has been restarted."
+
+    - name: Reloaded systemd daemon
+      debug:
+        msg: "The systemd daemon has been reloaded."

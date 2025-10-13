@@ -2,13 +2,35 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
-find_max
+*.hi
+*.chi
+*.chs
+*.hie
+*.dump-hi
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+.ghc.environment.*
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
-# Generated files
-max_result_*.txt
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```

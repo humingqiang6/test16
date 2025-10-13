@@ -1,24 +1,44 @@
 ```
-#Temp files
-*.tmp
-*.temp
-*.erl
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-#Logs
+# Logs and temp files
 *.log
-
-#Editor/IDE files
-.vscode/
-.idea/
+*.tmp
 *.swp
-*.swo
 
-#System files
-.DS_Store
-Thumbs.db
-
-#Environment
+# Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+.Python
+env/
+venv/
+.venv/
 ```

@@ -1,7 +1,6 @@
 ```
 # Compiled and build artifacts
 *.pyc
-__pycache__/
 *.o
 *.obj
 *.exe
@@ -9,11 +8,13 @@ __pycache__/
 *.so
 *.a
 *.out
+*.class
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
 target/
@@ -30,7 +31,7 @@ target/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/

@@ -1,38 +1,55 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
+# Puppet related
+**/modules/
+**/pkg/
+**/spec/fixtures/modules/
+**/.tmp/
+**/.bundle/
+**/Gemfile.lock
+
+# Common ignores
 *.log
 *.tmp
+*.swp
+*.swo
+*.out
 
-# Simulation and build directories
-sim/
-build/
-target/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
+# OS
+.DS_Store
+Thumbs.db
 
-# Coverage and test results
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Archives
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```

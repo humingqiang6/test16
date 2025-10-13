@@ -1,1 +1,9 @@
-Nothing should be ignored since the added file `word_freq.pl` is a source code file (Perl script) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Configuration files (if they follow the pattern of generated configs)
+config_*.toml
+```

@@ -1,8 +1,12 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
@@ -12,43 +16,39 @@
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
 
-# Editor/IDE files
+# IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build directories
+dist/
+build/
+target/
+*.out
 
-# Gradle
-.gradle/
+# Dependency directories
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.npm
+.yarn
+.yarn-cache
 
 # Compressed files
 *.zip

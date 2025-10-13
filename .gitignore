@@ -1,54 +1,69 @@
 ```
-# Jenkins artifacts
-*.jpi
-*.hpi
-*.war
-**/target/
+# Deployment files
+*.yaml
+*.yml
 
-# Logs
-*.log
-.jenkins/
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
+# Logs
+*.log
 
-# Editors
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
+# Python artifacts (if Python project detected)
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-*.so
-*.egg
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+.mypy_cache/
 
-# Compressed files
+# Java artifacts (if Java project detected)
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+
+# Compression files
 *.zip
 *.gz
 *.tar

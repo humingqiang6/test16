@@ -1,15 +1,5 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+(server_kjx92.js is a source file, so no .gitignore rules needed)
+
+```javascript
+
 ```

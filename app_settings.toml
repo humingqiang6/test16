@@ -1,0 +1,16 @@
+[app]
+name = "MyAwesomeApp"
+version = 1.0
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret123"
+database_name = "myapp_db"
+
+[features]
+enable_logging = true
+max_connections = 100
+session_timeout_minutes = 30

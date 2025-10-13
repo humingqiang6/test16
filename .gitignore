@@ -1,32 +1,31 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.beam
+*.ez
+*.plt
+*.dump
 
 # Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+deps/
+_build/
+ebin/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs and temp files
+*.log
+*.tmp
 
-# Distribution / packaging
+# OS
 .DS_Store
 Thumbs.db
 ```

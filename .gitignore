@@ -1,1 +1,1 @@
-(empty)
+Nothing should be ignored based on the provided file changes. The added file is a PowerShell script (.ps1) which is source code and should be tracked in version control.

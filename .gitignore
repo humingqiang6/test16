@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The only added file is `greeting_widget.dart`, which appears to be a source code file that should be tracked in version control.
+(focus_directive_8392.vue is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+
+(empty output)

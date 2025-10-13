@@ -1,4 +1,1 @@
-```
-# Configuration files
-config_*.xml
-```
+Nothing should be ignored since the added files (double_4436.erl, random_number.txt) are source/config files and not build artifacts, dependencies, or temp files.

@@ -1,18 +1,15 @@
 ```
-# Compiled and build artifacts
-*.class
+# Build artifacts
 *.o
 *.obj
+*.out
 
-# Dependencies
-*.jar
-*.war
-*.ear
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
 *.swp
+
+# Logs
+*.log
 
 # Editors
 .vscode/
@@ -22,32 +19,4 @@
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Gradle
-.gradle/
-build/
-
-# Maven
-target/
-
-# Python (if mixed project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.pytest_cache/
-.mypy_cache/
 ```

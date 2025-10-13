@@ -4,29 +4,13 @@
 *.obj
 *.out
 
-# Dependencies
-vendor/
+# Executables
+find_max
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-.DS_Store
-Thumbs.db
+# Output files
+output_*.txt
 ```

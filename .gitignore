@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the only added file is a Python source file (.py) which is not a build artifact, dependency, or temporary file.
+(random_server_12345.erl is a source code file, so no .gitignore rules needed)

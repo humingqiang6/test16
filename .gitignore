@@ -1,15 +1,13 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-ebin/
-_build/
+*.hi
+*.o
+*.hs
+myLengthProg
 
 # Dependencies
-deps/
-_rebar/
-_rebuild/
+dist/
+build/
 
 # Logs and temp files
 *.log
@@ -19,9 +17,4 @@ _rebuild/
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```

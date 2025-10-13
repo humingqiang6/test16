@@ -1,11 +1,1 @@
-```
-# PowerShell/Shell scripts temp files
-$PS1_FILENAME
-*.ps1
-*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-```
+Nothing to ignore - only a Scala source file was added.

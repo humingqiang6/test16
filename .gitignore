@@ -1,5 +1,1 @@
-(binary_classifier_8921.py is a source file, so no ignores needed)
-
-```python
-
-```
+Nothing needs to be added to .gitignore since the only change is adding a source file (.r file) without any build artifacts, dependencies, or temporary files.

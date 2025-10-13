@@ -1,76 +1,31 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Groovy build artifacts
+*.class
+build/
+target/
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+.gradle/
+lib/
+libs/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
-*.out
-
-# Dependency directories
-node_modules/
-.mypy_cache/
-.pytest_cache/
-.npm
-.yarn
-.yarn-cache
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```

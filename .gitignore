@@ -1,18 +1,16 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Dependencies
-*.mat
-*.fig
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -22,17 +20,8 @@
 # Editors
 .vscode/
 .idea/
-*.swo
-*.swp
 
-# MATLAB specific
-*.fig
-*.mat
-*.mex*
-```
-
-Wait, I need to reconsider this. The only added file is `sine_wave_script.m` which appears to be a MATLAB source file. This is a source code file, not a build artifact or temporary file. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-```
-
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

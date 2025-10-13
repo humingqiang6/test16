@@ -1,38 +1,27 @@
 ```
-# Compiled and build artifacts
-*.fs
-*.fsi
-*.fsx
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Dependencies
-.paket/
-.packages/
-bin/
-obj/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+
+# Temporary files
 *.tmp
-*.swp
+*.bak
+*.backup
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```

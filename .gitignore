@@ -1,9 +1,29 @@
 ```
-# Environment files
+#Temp files
+*.tmp
+temp_*
+
+#JavaScript build artifacts
+*.js.map
+*.min.js
+dist/
+build/
+
+#Logs
+*.log
+
+#Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Environment
 .env
 .env.local
-.env.*
-
-# Configuration files (if they follow the pattern of generated configs)
-config_*.toml
+*.env.*
 ```

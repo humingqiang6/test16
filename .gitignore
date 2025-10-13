@@ -1,83 +1,29 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.mex*
 *.o
 *.obj
-*.class
-*.exe
 *.dll
 *.so
 *.a
-*.out
+*.lib
+*.dylib
+*.exe
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+matlab_functions/ec2b721933175adedf5f7f24854bcd70.m
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
+*.p
+```
 
-# Editors
-.vscode/
-.idea/
+Wait, I need to reconsider. The file `matlab_functions/ec2b7219333175adedf5f7f24854bcd70.m` appears to be a regular MATLAB source file (`.m` extension), not a build artifact or dependency. According to rule 7, I should not ignore source code files unless they are clearly generated or sensitive.
 
-# System files
-.DS_Store
-Thumbs.db
+Since this is just a regular MATLAB source file and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+```
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.tox/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```

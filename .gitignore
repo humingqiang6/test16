@@ -1,5 +1,4 @@
-(server_kjx92.js is a source file, so no .gitignore rules needed)
-
-```javascript
-
+```
+tmp/
+*.pl
 ```

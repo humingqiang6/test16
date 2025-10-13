@@ -1,1 +1,1 @@
-Nothing should be ignored since only a JavaScript source file (server_abc123.js) was added, which is a source code file that should be tracked in version control.
+Nothing should be ignored since the added files are source code files (.php and .html) which are not build artifacts, dependencies, or temporary files.

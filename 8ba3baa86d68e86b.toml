@@ -1,0 +1,17 @@
+# Application Configuration
+
+[app]
+name = "MyAwesomeApp"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret"
+database_name = "myapp_db"
+
+[logging]
+level = "info"
+file = "app.log"

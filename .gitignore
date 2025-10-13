@@ -1,71 +1,39 @@
 ```
-# Dependencies
-node_modules/
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.so
+*.o
+*.a
+*.dylib
+*.dll
+*.so
 
-# Build outputs
-dist/
+# Build artifacts
 build/
-*.js
-*.ts
-*.tsx
-*.css
-
-# TypeScript
-*.tsbuildinfo
-*.d.ts
-
-# Vite
-!.vite/
-vite.config.ts
+dist/
+lib/
+deps/
 
 # Environment
-.env
-.env.local
-.env.*
+.julia/
+.JuliaFormatter.toml
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
 # Logs
 *.log
 
-# Editor
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temporary files
-*.tmp
-*.temp
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```

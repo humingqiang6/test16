@@ -1,33 +1,18 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# VBA/Office files
+*.tmp
+*.log
+*.bak
+*.~*
+*.cache
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Dependencies
-requirements.txt.bak
-
-# Logs
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
 *.log
 
-# OS generated files
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```

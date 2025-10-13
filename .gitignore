@@ -1,4 +1,29 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only Makefile added, which is a source/config file
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

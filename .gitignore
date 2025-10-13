@@ -1,31 +1,10 @@
 ```
 # Compiled and build artifacts
+*.hi
 *.o
 *.obj
 *.out
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Go-specific
-*.test
-*.prof
+# Executables
+list_length
 ```

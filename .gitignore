@@ -1,4 +1,38 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only Makefile added, which is a source/config file
+# Compiled and build artifacts
+*.fs
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+.paket/
+.packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

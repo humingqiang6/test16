@@ -2,13 +2,22 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.p_o
+dist/
+build/
+cabal-dist/
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.cabal-sandbox/
+cabal-dev/
+*.cabal/packages/
+*.hi-boot
+*.dump-hi
+*.dump-boot
 
 # Logs and temp files
 *.log
@@ -18,6 +27,8 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+*.swp
+*~
 
 # Environment
 .env
@@ -29,43 +40,7 @@ coverage/
 htmlcov/
 .coverage
 
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
-
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Git
-.git/
-!.gitignore
-
-# Compression
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```

@@ -1,15 +1,17 @@
 ```
-# VBA files
-*.vba
-
-# Backup and temporary VBA files
-*.bak
+# Temporary files
 *.tmp
-*~
+*.temp
+
+# Log files
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
-
-Wait, let me reconsider. The file `random_dc424f472fefb9b1.vba` appears to be a VBA source file, which is likely source code that should be tracked in git, not ignored. VBA files are typically source code files similar to `.py` or `.js` files.
-
-Since this appears to be a legitimate source code file and not a build artifact, temp file, or dependency, no .gitignore rules are needed.
-
-(empty — output nothing)

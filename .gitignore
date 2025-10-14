@@ -1,13 +1,4 @@
 ```
-# Erlang/OTP
-*.beam
-*.app
-*.app.src
-ebin/
-deps/
-_build/
-erl_crash.dump
-
-# Generated files
-generated_*.erl
+# GitHub Actions workflow artifacts
+.github/workflows/test_workflow_123.yml
 ```

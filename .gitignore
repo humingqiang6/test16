@@ -1,35 +1,5 @@
-```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
+(button_styles_9231.css is a source file, so no ignores needed)
 
-# Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
+```css
 
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```

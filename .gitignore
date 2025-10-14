@@ -6,7 +6,6 @@ __pycache__/
 # Dependencies
 .venv/
 venv/
-node_modules/
 
 # Logs and temp files
 *.log
@@ -28,15 +27,15 @@ htmlcov/
 .coverage
 
 # Python specific
+*.pyc
 *.pyo
 *.pyd
 .Python
 *.so
-
-# Build directories
+*.egg-info/
 dist/
 build/
-*.egg-info/
+*.egg
 
 # System files
 .DS_Store

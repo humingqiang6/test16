@@ -1,5 +1,16 @@
-(random_numbers.f90 is a source code file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-```gitignore
+# Executables
+find_max
 
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```

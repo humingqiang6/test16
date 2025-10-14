@@ -1,0 +1,41 @@
+<?php
+
+class Car {
+    private $make;
+    private $model;
+    private $year;
+    private $isRunning;
+
+    public function __construct($make, $model, $year) {
+        $this->make = $make;
+        $this->model = $model;
+        $this->year = $year;
+        $this->isRunning = false;
+    }
+
+    public function start() {
+        if (!$this->isRunning) {
+            $this->isRunning = true;
+            echo "The {$this->year} {$this->make} {$this->model} has started.\n";
+        } else {
+            echo "The car is already running.\n";
+        }
+    }
+
+    // Optional: A method to stop the car
+    public function stop() {
+        if ($this->isRunning) {
+            $this->isRunning = false;
+            echo "The {$this->year} {$this->make} {$this->model} has stopped.\n";
+        } else {
+            echo "The car is already off.\n";
+        }
+    }
+
+    // Optional: Get a string representation of the car
+    public function __toString() {
+        return $this->year . ' ' . $this->make . ' ' . $this->model;
+    }
+}
+
+?>

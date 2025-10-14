@@ -1,31 +1,22 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
-*.o
-*.obj
+*.php~
 
-# Dependencies
-_dbuild/
-.opam/
-esy.lock/
-
-# Editors
-.vscode/
-.idea/
+# Editor/IDE files
 *.swp
 *.swo
-
-# Logs and temp files
-*.log
 *.tmp
 
-# System
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+\#*\#
+.bak
 ```

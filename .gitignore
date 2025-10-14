@@ -1,1 +1,16 @@
-Nothing to output - the change list contains only a source code file (.lua) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Memory usage files
+memory_usage_*.txt
+
+# Environment files
+.env
+.env.local
+*.env.*
+```

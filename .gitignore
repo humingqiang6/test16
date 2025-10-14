@@ -1,4 +1,1 @@
-```
-# Configuration and compose files
-docker-compose*.yml
-```
+Nothing needs to be added to .gitignore since only a Ruby source file (`puppet_network_config.rb`) was added, which is a source code file that should be tracked in version control.

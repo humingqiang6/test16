@@ -1,4 +1,3 @@
-```
-# Backup files
-backup_*.sh
-```
+(document_9j2k4l8.tex is a source file, not a build artifact or temp file, so no .gitignore rules needed)
+
+(empty - output nothing)

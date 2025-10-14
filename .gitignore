@@ -1,59 +1,256 @@
 ```
-# Compiled Java/Scala classes
-*.class
+# Compressed files
+*.tar.gz
+*.gz
+*.zip
 
-# Dependencies
-target/
-lib/
-project/
+# Julia specific
+julia-*/
+*.ji
+*.so
 
-# Editors
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.pytest_cache/
-.mypy_cache/
 
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Gradle
-.gradle/
+# Build directories
+dist/
 build/
+target/
+bin/
+tmp/
+temp/
 
-# Other common ignores
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+vendor/
+_deps/
+
+# Testing
+*.tmp
+*.temp
+
+# Julia artifacts and build files
+*.ji
+*.so
+*.cache
+julia-*/share/julia/compiled/
+julia-*/share/julia/base.cache
+
+# Julia stdlib test packages (from the extensive test structure)
+julia-*/share/julia/stdlib/*/test/
+julia-*/share/julia/stdlib/*/*/test/
+
+# Julia test directory files
+julia-*/share/julia/test/
+test_julia.jl
+
+# Julia package artifacts
+julia-*/share/julia/stdlib/*/*_jll/
+
+# Julia package build artifacts
+julia-*/share/julia/stdlib/*/deps/build.jl
+
+# Julia package manifests
+julia-*/share/julia/stdlib/*/Manifest.toml
+
+# Julia package test manifests
+julia-*/share/julia/stdlib/*/test/*/Manifest.toml
+
+# Julia package resolvedata
+julia-*/share/julia/stdlib/*/test/resolvedata.tar.gz
+
+# Julia package registry test files
+julia-*/share/julia/stdlib/*/test/test_packages/
+
+# Julia package extension test files
+julia-*/share/julia/stdlib/*/test/ExtensionExamples/
+
+# Julia package monorepo test files
+julia-*/share/julia/stdlib/*/test/monorepo/
+
+# Julia package force_latest_compatible_version test files
+julia-*/share/julia/stdlib/*/test/force_latest_compatible_version/
+
+# Julia package BigProject test files
+julia-*/share/julia/stdlib/*/test/BigProject/
+
+# Julia package Sandbox test files
+julia-*/share/julia/stdlib/*/test/Sandbox*/
+
+# Julia package SameNameDifferentUUID test files
+julia-*/share/julia/stdlib/*/test/SameNameDifferentUUID/
+
+# Julia package Unregistered test files
+julia-*/share/julia/stdlib/*/test/Unregistered*/
+
+# Julia package TransferSubgraph test files
+julia-*/share/julia/stdlib/*/test/TransferSubgraph/
+
+# Julia package ShouldPreserve test files
+julia-*/share/julia/stdlib/*/test/ShouldPreserve*/
+
+# Julia package TestSubgraphTracking test files
+julia-*/share/julia/stdlib/*/test/TestSubgraphTracking*/
+
+# Julia package Sandbox_Preserve test files
+julia-*/share/julia/stdlib/*/test/Sandbox_Preserve*/
+
+# Julia package ExtraDirectDep test files
+julia-*/share/julia/stdlib/*/test/ExtraDirectDep/
+
+# Julia package DependsOnExample test files
+julia-*/share/julia/stdlib/*/test/DependsOnExample/
+
+# Julia package NotUpdated test files
+julia-*/share/julia/stdlib/*/test/NotUpdated/
+
+# Julia package Unpruned test files
+julia-*/share/julia/stdlib/*/test/Unpruned/
+
+# Julia package CompatOutOfSync test files
+julia-*/share/julia/stdlib/*/test/CompatOutOfSync/
+
+# Julia package PackageWithDependency test files
+julia-*/share/julia/stdlib/*/test/PackageWithDependency/
+
+# Julia package ExtensionExamples test files
+julia-*/share/julia/stdlib/*/test/ExtensionExamples/
+
+# Julia package TOML test files
+julia-*/share/julia/stdlib/*/test/TOML/
+
+# Julia package x test files
+julia-*/share/julia/stdlib/*/test/x*/
+
+# Julia package BasicSandbox test files
+julia-*/share/julia/stdlib/*/test/BasicSandbox/
+
+# Julia package BuildProjectFixedDeps test files
+julia-*/share/julia/stdlib/*/test/BuildProjectFixedDeps/
+
+# Julia package BasicTestTarget test files
+julia-*/share/julia/stdlib/*/test/BasicTestTarget/
+
+# Julia package EmptyPackage test files
+julia-*/share/julia/stdlib/*/test/EmptyPackage/
+
+# Julia package Example test files
+julia-*/share/julia/stdlib/*/test/Example/
+
+# Julia package ArtifactInstallation test files
+julia-*/share/julia/stdlib/*/test/ArtifactInstallation/
+
+# Julia package ArtifactOverrideLoading test files
+julia-*/share/julia/stdlib/*/test/ArtifactOverrideLoading/
+
+# Julia package ArtifactTOMLSearch test files
+julia-*/share/julia/stdlib/*/test/ArtifactTOMLSearch/
+
+# Julia package AugmentedPlatform test files
+julia-*/share/julia/stdlib/*/test/AugmentedPlatform/
+
+# Julia package BasicCompat test files
+julia-*/share/julia/stdlib/*/test/BasicCompat/
+
+# Julia package CompatExtras test files
+julia-*/share/julia/stdlib/*/test/CompatExtras/
+
+# Julia package FailBuild test files
+julia-*/share/julia/stdlib/*/test/FailBuild/
+
+# Julia package MainRepo test files
+julia-*/share/julia/stdlib/*/test/MainRepo/
+
+# Julia package Status test files
+julia-*/share/julia/stdlib/*/test/Status/
+
+# Julia package TestArguments test files
+julia-*/share/julia/stdlib/*/test/TestArguments/
+
+# Julia package TestDepCompat test files
+julia-*/share/julia/stdlib/*/test/TestDepCompat/
+
+# Julia package TestDepTracking test files
+julia-*/share/julia/stdlib/*/test/TestDepTracking*/
+
+# Julia package TestFailure test files
+julia-*/share/julia/stdlib/*/test/TestFailure/
+
+# Julia package TestTarget test files
+julia-*/share/julia/stdlib/*/test/TestTarget*/
+
+# Julia package BothOldAndNew test files
+julia-*/share/julia/stdlib/*/test/force_latest_compatible_version/BothOldAndNew/
+
+# Julia package DirectDepWithoutCompatEntry test files
+julia-*/share/julia/stdlib/*/test/force_latest_compatible_version/DirectDepWithoutCompatEntry/
+
+# Julia package NewOnly test files
+julia-*/share/julia/stdlib/*/test/force_latest_compatible_version/NewOnly/
+
+# Julia package OldOnly test files
+julia-*/share/julia/stdlib/*/test/force_latest_compatible_version/OldOnly*/
+
+# Julia package HasDepWithExtensions test files
+julia-*/share/julia/stdlib/*/test/ExtensionExamples/HasDepWithExtensions.jl/
+
+# Julia package HasExtensions test files
+julia-*/share/julia/stdlib/*/test/ExtensionExamples/HasExtensions.jl/
+
+# Julia package matrices test files
+julia-*/share/julia/stdlib/*/test/matrices/
+
+# Julia package depot test files
+julia-*/share/julia/test/depot/
+
+# Julia package gcext test files
+julia-*/share/julia/test/gcext/
+
+# Julia package embedding test files
+julia-*/share/julia/test/embedding/
+
+# Julia package clangsa test files
+julia-*/share/julia/test/clangsa/
+
+# Julia package llvmpasses test files
+julia-*/share/julia/test/llvmpasses/
+
+# Julia package compiler test files
+julia-*/share/julia/test/compiler/
+
+# Julia package manifest test files
+julia-*/share/julia/test/manifest/
+
+# Julia package testhelpers files
+julia-*/share/julia/test/testhelpers/
+
+# Julia package test files
+julia-*/share/julia/test/*.jl
+
 ```

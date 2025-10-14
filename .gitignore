@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes. The added file 'user_recipe_5f3b1a.rb' is a source code file that should be tracked in version control.
+```
+# R plots and generated files
+*.pdf
+*.png
+
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+```

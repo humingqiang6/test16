@@ -1,15 +1,12 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-ebin/
-_build/
+*.o
+*.obj
+*.out
 
 # Dependencies
+.crystal/
 deps/
-_rebar/
-_rebuild/
 
 # Logs and temp files
 *.log

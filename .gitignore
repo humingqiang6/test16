@@ -1,4 +1,7 @@
 ```
+# GraphQL files
+*.graphql
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -8,7 +11,6 @@ __pycache__/
 *.dll
 *.so
 *.a
-*.exe
 *.out
 
 # Dependencies
@@ -17,7 +19,25 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Build directories
 dist/
@@ -34,27 +54,6 @@ __pycache__/
 *.so
 *.egg-info/
 .eggs/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Compressed files
 *.zip

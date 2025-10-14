@@ -1,4 +1,21 @@
 ```
-# PDF output files
-*.pdf
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Ansible/Playbook related
+*.retry
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+```
+
+Wait, let me reconsider. The only file added is `restart_service_playbook_12345.yml` which appears to be a YAML configuration file that should likely be version controlled, not ignored. Since this is just a configuration file and not a build artifact, temp file, or dependency, it should not be ignored.
+
+```
+
 ```

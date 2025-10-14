@@ -1,1 +1,39 @@
-(book_data.json is a data file, not a build artifact, dependency, or temp file - it should not be ignored)
+```
+#Temp files
+*.tmp
+tmp.*
+
+#Scala specific
+*.class
+*.jar
+*.scala_bak
+*.sc_bak
+
+#Compiled and build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+target/
+
+#Dependencies
+.sbt/
+project/
+lib_managed/
+src_managed/
+
+#Logs and temp files
+*.log
+*.swp
+
+#Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#System
+.DS_Store
+Thumbs.db
+```

@@ -1,19 +1,13 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
-*.so
-*.dll
-*.dylib
+*.obj
 
 # Dependencies
-renv/
-packrat/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -29,7 +23,16 @@ packrat/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 ```

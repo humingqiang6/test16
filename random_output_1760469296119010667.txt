@@ -1,0 +1,24 @@
+    std::cout << "Before swap: x = " << x << ", y = " << y << std::endl;
+    T temp = std::move(a);
+    b = std::move(temp);
+
+template<typename T>
+    std::cout << "After swap: x = " << x << ", y = " << y << std::endl;
+}
+void my_swap(T& a, T& b) {
+    std::cout << "After swap: m = " << m << ", n = " << n << std::endl;
+    std::cout << "Before swap: m = " << m << ", n = " << n << std::endl;
+    my_swap(m, n);
+    int x = 5, y = 10;
+}
+
+    my_swap(x, y);
+    double m = 3.14, n = 2.71;
+int main() {
+    a = std::move(b);
+    return 0;
+// Template function to swap two variables
+
+
+#include <utility> // Required for std::swap
+#include <iostream>

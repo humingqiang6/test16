@@ -1,1 +1,45 @@
-(service_restart_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# CI/CD
+.github/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+pip-log.txt
+pip-selfcheck.json
+
+# Build artifacts
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

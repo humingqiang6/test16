@@ -1,18 +1,19 @@
 ```
-# Puppet related
-**/modules/
-**/pkg/
-**/spec/fixtures/modules/
-**/.tmp/
-**/.bundle/
-**/Gemfile.lock
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Common ignores
+# Dependencies
+lib/
+target/
+build/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.out
 
 # Environment
 .env
@@ -25,11 +26,25 @@
 *.swp
 *.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
-# Archives
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Gradle
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Compression files
 *.zip
 *.gz
 *.tar

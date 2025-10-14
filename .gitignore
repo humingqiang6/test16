@@ -1,16 +1,24 @@
 ```
-# VBA/Office files
-*.tmp
-*.log
-*.bak
-*.~*
-*.cache
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Dependencies
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
 *.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store

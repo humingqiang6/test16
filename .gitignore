@@ -1,1 +1,32 @@
-(service-config-2847.yaml is a config file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.beam
+*.ez
+*.eex
+*.leex
+*.heex
+
+# Dependencies
+deps/
+_build/
+cover/
+erl_crash.dump
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Test coverage
+cover/
+```

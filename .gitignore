@@ -1,18 +1,4 @@
 ```
-# VBA/Office files
-*.tmp
-*.log
-*.bak
-*.~*
-*.cache
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
+# CI/CD
+.gitlab-ci.yml
 ```

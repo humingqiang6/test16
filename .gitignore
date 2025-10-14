@@ -1,43 +1,42 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
 *.o
-*.obj
+*.a
+*.so
+*.exe
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+# Coverage and testing
 .coverage
 coverage/
 htmlcov/
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Testing
-.pytest_cache/
-.mypy_cache/
+# System files
+.DS_Store
+Thumbs.db
 ```

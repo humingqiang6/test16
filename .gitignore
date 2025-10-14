@@ -1,4 +1,23 @@
 ```
-# GraphQL schema files
-schema.graphql
+#Compiled and build artifacts
+*.ji
+*.o
+*.obj
+
+#Dependencies
+julia-*/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
+.vscode/
+.idea/
 ```

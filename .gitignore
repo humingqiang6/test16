@@ -1,23 +1,38 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# User data files
-user_data_*.txt
+# Go specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+*.test
+*.prof
+.cover
 ```

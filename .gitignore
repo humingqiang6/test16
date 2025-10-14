@@ -1,20 +1,20 @@
 ```
-# Compiled and build artifacts
-*.hi
-*.o
-*.hs
-myLengthProg
-
-# Dependencies
-dist/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Thrift generated files
+*.thrift.goc
+*.thrift.go
+*.thrift.py
+*.thrift.js
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.cpp
+*.thrift.st
+*.thrift.php
+*.thrift.d
+*.thrift.py
+*.thrift.rs
+*.thrift
 ```

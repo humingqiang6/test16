@@ -1,9 +1,19 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
-.env.*
-
-# Configuration files (if they follow the pattern of generated configs)
-config_*.toml
+*.env.*
 ```

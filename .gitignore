@@ -1,23 +1,23 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.plc
+*.plx
+*.pmc
 
 # Dependencies
-vendor/
+lib/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
 ```

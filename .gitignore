@@ -1,31 +1,4 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
-*.o
-*.obj
-
-# Dependencies
-_dbuild/
-.opam/
-esy.lock/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
+# PDF output files
+*.pdf
 ```

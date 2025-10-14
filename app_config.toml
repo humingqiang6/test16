@@ -1,0 +1,15 @@
+[app]
+name = "My Awesome App"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+username = "admin"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+workers = 4

@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as only a Python source file (`matrix_mult_9994.py`) was added without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored in this case, as the only added file is a VBA source file (.vba) which is source code that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding to .gitignore.

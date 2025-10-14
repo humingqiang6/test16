@@ -1,1 +1,33 @@
-Nothing should be ignored since only a source code file (.rs) was added.
+```
+# R build artifacts and outputs
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData
+*.Rds
+
+# Output files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Dependencies (if any R-specific package directories appear)
+renv/
+packrat/
+```

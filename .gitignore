@@ -1,1 +1,30 @@
-(test_string_reverse_789.py is a source code file, and there are no build artifacts, dependencies, or temp files in the changes, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+
+# Dependencies
+cpanfile/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```

@@ -1,30 +1,39 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
 # Dependencies
-target/
-.cargo/
-Cargo.lock
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build outputs
+dist/
+build/
+coverage/
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment variables
 .env
 .env.local
-*.env.*
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Python cache (if any Python files are added later)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.ts.map
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

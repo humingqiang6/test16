@@ -1,4 +1,1 @@
-```
-# PDF output files
-*.pdf
-```
+Nothing should be ignored based on the provided file changes. The added file 'factorial_method_2347.rb' is a source code file that should be tracked in version control.

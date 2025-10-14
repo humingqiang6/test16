@@ -1,61 +1,58 @@
 ```
-# Dependencies
-node_modules/
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
 
-# Build artifacts
-dist/
-build/
-*.js
-*.js.map
-*.min.js
-*.css
-*.css.map
-*.min.css
+# Scala specific
+*.class
+*.jar
+*.war
+*.ear
+*.scala~
+*.sc~
+target/
 
-# Angular specific
-.angular/
-coverage/
-.aot/
-.ng_build/
-tmp/
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 .env.
 
-# Logs
-*.log
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# OS
+# System
 .DS_Store
 Thumbs.db
-
-# Python (if any Python files exist in project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# MyPy
-.mypy_cache/
-
-# PyTest
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nox/
 .pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip

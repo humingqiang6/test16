@@ -1,21 +1,6 @@
 ```
-# Compiled files
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.o
-*.obj
-
-# Build artifacts
-build/
-dist/
-.nimble/
-nimcache/
-
-# Dependencies
-vendor/
+# Compiled and build artifacts
+*.cr
 
 # Logs and temp files
 *.log
@@ -25,27 +10,11 @@ vendor/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.mypy_cache/
-.pytest_cache/
-.tox/
 
 # System files
 .DS_Store

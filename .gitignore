@@ -1,4 +1,22 @@
 ```
-# Compiled and build artifacts
-*.fs
+# VBA specific ignores
+*.bas.bak
+*.bas~
+*.vba.bak
+*.vba~
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

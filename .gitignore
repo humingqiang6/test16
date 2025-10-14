@@ -1,18 +1,22 @@
 ```
-# Puppet related
-**/modules/
-**/pkg/
-**/spec/fixtures/modules/
-**/.tmp/
-**/.bundle/
-**/Gemfile.lock
+# Compiled and build artifacts
+*.h5
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Common ignores
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.out
 
 # Environment
 .env
@@ -22,34 +26,17 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 ```

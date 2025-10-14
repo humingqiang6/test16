@@ -1,35 +1,37 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
 
 # Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
 .vscode/
 .idea/
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
 
 # Python
 __pycache__/
@@ -39,11 +41,19 @@ __pycache__/
 .Python
 *.so
 
-# Go
-*.a
-*.o
-*.so
+# Build artifacts
+dist/
+build/
 *.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip

@@ -1,26 +1,31 @@
 ```
-# Julia-specific compiled files
+#Compiled and build artifacts
 *.ji
-*.so
-*.cache
+*.o
+*.obj
+*.out
 
-# Julia installation directory
+#Dependencies
 julia-*/
-julia.tar.gz
+.JuliaProject
+.JuliaLocalPreferences.toml
 
-# Julia test files
-julia-*/test/**
-!julia-*/test/**/*.jl
+#Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Julia stdlib artifacts (keeping source files)
-julia-*/stdlib/v1.10/**/compiled/
-julia-*/stdlib/v1.10/**/deps/build.jl
-julia-*/stdlib/v1.10/**/Manifest.toml
+#Environment
+.env
+.env.local
+*.env.*
 
-# Julia base and system files
-julia-*/share/julia/base.cache
-julia-*/share/julia/julia-config.jl
+#Editors
+.vscode/
+.idea/
 
-# Temporary Julia files
-*.tar.gz
+#System files
+.DS_Store
+Thumbs.db
 ```
+julia-1.9.4-linux-x86_64.tar.gz

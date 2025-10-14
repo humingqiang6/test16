@@ -1,1 +1,43 @@
-Nothing should be ignored since only a source code file (Student.java) was added without any build artifacts, dependencies, or temporary files.
+```
+# Plots and generated files
+*.pdf
+*.png
+
+# R files
+*.r
+
+# Temporary and generated files
+*.tmp
+*.log
+
+# Environment and cache
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.so
+*.dll
+*.exe
+*.out
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

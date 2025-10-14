@@ -1,5 +1,57 @@
-(tensorflow_linear_regression_0.7254931825683493.py is a source code file, so no .gitignore rules needed)
+```fsharp
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
 
-```python
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.out
+bin/
+obj/
+out/
 
+# Dependencies
+packages/
+.paket/
+ paket-files/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.useros
+*.userprefs.user
+*.useros.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build output
+dist/
+build/
+target/
 ```

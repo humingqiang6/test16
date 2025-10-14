@@ -1,9 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Configuration files (if they follow the pattern of generated configs)
-config_*.toml
+# Query files
+query_*.sql
 ```

@@ -1,55 +1,65 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
+*.swiftdoc
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-pip-log.txt
-pip-selfcheck.json
+Pods/
+Carthage/
+.swiftlint.yml
+*.xcodeproj/
+*.xcworkspace/
 
-# Build artifacts
-dist/
-build/
-*.egg-info/
-.coverage
-coverage/
-htmlcov/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# IDE specific
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Compiled files
-*.pyc
-*.class
-*.o
+# System files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+target/
+*.app
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
 
 # Compressed files
 *.zip

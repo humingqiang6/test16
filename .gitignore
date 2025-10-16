@@ -1,16 +1,17 @@
-```rust
+```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-target/
-Cargo.lock
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -28,7 +29,18 @@ Cargo.lock
 *.swp
 *.swo
 
-# Rust-specific
-**/target/
-Cargo.lock
+# Build directories
+build/
+dist/
+target/
+.gradle/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

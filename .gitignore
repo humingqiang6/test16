@@ -1,1 +1,8 @@
-Nothing should be ignored since the added file `iterate_list.groovy` is a source code file and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# XML files that might be generated/config files
+*.xml
+
+# If these are build artifacts or temporary files
+Z0RpSqPF1kPG.xml
+app_config.xml
+```

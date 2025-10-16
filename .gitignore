@@ -1,88 +1,19 @@
 ```
-# VBA files
-*.vba
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Editor/IDE files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Build artifacts
-dist/
-build/
-target/
-*.tar
-*.gz
-*.zip
-*.rar
-*.7z
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.julia/
-zig*/
-julia-*/
-
-# Compressed files
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Editor specific
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Images (do not ignore)
-# .png, .jpg, .jpeg, .bmp, .gif, .webm are kept in version control
 ```

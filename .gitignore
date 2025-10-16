@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes, as only a Ruby source file (`factorial_method_1284.rb`) was added without any build artifacts, dependencies, or temporary files.
+```
+# PowerShell temp files
+*.tmp
+*.temp
+
+# Random/temporary script files
+date_time_*.ps1
+```

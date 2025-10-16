@@ -1,1 +1,24 @@
-Nothing needs to be added to .gitignore since only a JavaScript source file (server_kj39sd.js) was added, which is a source code file that should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.groovy.class
+
+# Dependencies
+.gradle/
+build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```

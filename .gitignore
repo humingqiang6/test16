@@ -1,19 +1,66 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Build artifacts
+bin/
+obj/
 
-# Logs and temp files
-*.log
+# Dependencies
+*.deps.json
+*.runtimeconfig.json
+
+# Compiled files
+*.dll
+*.pdb
+*.exe
+*.so
+*.dylib
+*.class
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*.cache
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.egg
+
+# .NET specific
+*.nupkg
+*.snupkg
+NuGet.Config
+packages/
 ```

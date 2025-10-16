@@ -1,18 +1,1 @@
-```
-# VBA/Office files
-*.tmp
-*.log
-*.bak
-*.~*
-*.cache
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored since only a single Fortran source file (.f90) was added, which is source code and should be tracked in version control.

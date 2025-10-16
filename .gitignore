@@ -1,16 +1,16 @@
 ```
-# CI/CD
-.github/
-
-# Environment
-.env
-.env.local
-.env.*
+# Jenkins artifacts
+Jenkinsfile.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -23,12 +23,10 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-dist/
-build/
 target/
 .gradle/
 
-# Compiled/Binary files
+# Compiled files
 *.pyc
 *.class
 *.o
@@ -38,6 +36,10 @@ target/
 *.a
 *.obj
 *.out
+
+# Build directories
+dist/
+build/
 
 # System files
 .DS_Store

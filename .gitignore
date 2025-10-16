@@ -1,1 +1,72 @@
-Nothing should be ignored since only a source code file (.rs) was added.
+```
+# VBA/Excel related files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.vbw
+*.xlsm
+*.xlsb
+*.xlam
+*.xla
+*.xlt
+*.xltx
+*.xltm
+*.xlc
+*.xlm
+*.xlr
+*.xlw
+*.xll
+*.dll
+*.exe
+*.tmp
+
+# Backup files
+*~
+*.bak
+*.wbk
+*.tmp
+
+# Thumbnails and system files
+Thumbs.db
+~$*
+.DS_Store
+desktop.ini
+
+# Environment and cache
+.env
+.env.local
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.egg-info
+.installed.cfg
+*.manifest
+*.spec
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```

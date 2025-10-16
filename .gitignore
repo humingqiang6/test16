@@ -1,1 +1,24 @@
-(service-config-2847.yaml is a config file, so it should not be ignored)
+```
+# Serverless framework
+.serverless/
+.serverless_plugins/
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
+.vscode/
+.idea/
+```

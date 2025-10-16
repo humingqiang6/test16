@@ -1,21 +1,61 @@
 ```
-# Configuration and deployment files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.aar
+*.so
+*.dll
+*.exe
+*.out
 
-# Ansible/Playbook related
-*.retry
-*.log
+# Dependencies
+.gradle/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 
-# Temporary and backup files
-*.tmp
-*.bak
+# Build directories
+build/
+dist/
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
 *.swp
-*~
-```
+*.swo
 
-Wait, let me reconsider. The only file added is `restart_service_playbook_12345.yml` which appears to be a YAML configuration file that should likely be version controlled, not ignored. Since this is just a configuration file and not a build artifact, temp file, or dependency, it should not be ignored.
+# Logs and temp files
+*.log
+*.tmp
+*.temp
 
-```
+# Environment
+.env
+.env.local
+*.env.*
 
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Gradle
+.gradle/
+!gradle/
+gradle/
+*.lock
+
+# Kotlin/Android
+*.kotlin_metadata
+*.kotlin_built
 ```

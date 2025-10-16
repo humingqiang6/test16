@@ -1,4 +1,7 @@
 ```
-# GraphQL schema
-schema.graphql
+*.tmp
+*.swp
+*.log
+.DS_Store
+Thumbs.db
 ```

@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The only file added is `student_grades.lua`, which is a source code file and should not be ignored.
+```
+#Temp files
+*.tmp
+*.vba
+```

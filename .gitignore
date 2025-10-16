@@ -1,20 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Zig build artifacts
+*.zig
+build_*.zig
+program_*.zig
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+zig-cache/
+zig-out/
 
 # Logs and temp files
 *.log
@@ -24,13 +16,9 @@ target/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```

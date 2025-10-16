@@ -1,4 +1,22 @@
 ```
-# CI/CD
-.github/workflows/
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System
+.DS_Store
+Thumbs.db
 ```

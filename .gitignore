@@ -1,29 +1,39 @@
-```
+```php
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
 # Compiled and build artifacts
-*.fsx
-*.fsi
-*.dll
+*.o
+*.obj
 *.exe
-*.pdb
-*.cache
-*.log
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.paket/
-packages/
-bin/
-obj/
+vendor/
+node_modules/
+composer.lock
 
-# Editors
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store

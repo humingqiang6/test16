@@ -1,6 +1,49 @@
 ```
-# PowerShell/Windows specific
-*.ps1~
-*.psd1~
-*.psm1~
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+build/
+dist/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+
+# System files
+.DS_Store
+Thumbs.db
 ```

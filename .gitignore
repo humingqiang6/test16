@@ -1,13 +1,43 @@
 ```
-# Julia installation
-julia-*/
-julia.tar.gz
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Compiled files
-*.so
-*.ji
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Documentation and cache
-*.cache
-share/doc/julia/html/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Build directories
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
 ```

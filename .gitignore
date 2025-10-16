@@ -1,23 +1,41 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.beam
+*.ex~
 
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
-*.log
+# Debug and temporary files
+*debug.ex
 *.tmp
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
 ```

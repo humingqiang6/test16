@@ -1,1 +1,44 @@
-(empty)
+```
+# GraphQL files
+*.graphql
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.venv/
+venv/
+.env/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.nyc_output/
+```

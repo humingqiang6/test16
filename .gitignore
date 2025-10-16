@@ -1,34 +1,22 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
+```
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+Wait, let me reconsider. The files added are `.m` files which are MATLAB source files, not build artifacts. According to rule 6, if the change list contains only source files (`.m` is a source code file), then output nothing.
 
-# Environment
-.env
-.env.local
-.env.*
+```
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
 ```

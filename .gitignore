@@ -1,23 +1,20 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.julia_packages/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Editor/IDE files
-.vscode/
-.idea/
 *.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# User data files
-user_data_*.txt
+# Editors
+.jl.bak
+.jl.swp
 ```

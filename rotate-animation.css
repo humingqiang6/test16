@@ -1,0 +1,43 @@
+/* 旋转动画样式 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 可选：让动画更有趣，添加颜色变化 */
+.rotating-element.colorful {
+  animation: rotate-colorful 3s linear infinite;
+}
+
+@keyframes rotate-colorful {
+  0% {
+    transform: rotate(0deg);
+    background-color: #3498db;
+  }
+  25% {
+    background-color: #e74c3c;
+  }
+  50% {
+    transform: rotate(180deg);
+    background-color: #f39c12;
+  }
+  75% {
+    background-color: #2ecc71;
+  }
+  100% {
+    transform: rotate(360deg);
+    background-color: #3498db;
+  }
+}

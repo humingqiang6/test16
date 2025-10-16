@@ -1,7 +1,18 @@
 ```
+# Temp files
 *.tmp
-*.swp
+*.temp
+tmp.*
+
+# Perl specific
+*.pl~
+*.plx~
+perl-*
+
+# Logs
 *.log
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```

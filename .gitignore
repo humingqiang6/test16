@@ -1,1 +1,10 @@
-Nothing should be ignored in this case, as the added files are Python source files (.py) which are source code and should be tracked in version control.
+```
+# Temp files
+*.tmp
+*.temp
+tmp.*
+
+# JSON temp files
+*.json.tmp
+tmp.*.json
+```

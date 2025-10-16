@@ -1,35 +1,29 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Distribution and build artifacts
-dist/
-build/
-*.egg-info/
+# Generated from Thrift file
+*.thrift~
+*.thrift.java
+*.thrift.py
+*.thrift.js
+*.thrift.go
+*.thrift.php
+*.thrift.rb
+*.thrift.perl
+*.thrift.cpp
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.d
+*.thrift.delphi
+*.thrift.erl
+*.thrift.haxe
+*.thrift.html
+*.thrift.js
+*.thrift.json
+*.thrift.lua
+*.thrift.ocaml
+*.thrift.perl
+*.thrift.php
+*.thrift.py
+*.thrift.rb
+*.thrift.st
+*.thrift.wsdl
 ```

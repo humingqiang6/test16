@@ -1,1 +1,13 @@
-(empty)
+```
+# Julia installation
+julia-*/
+julia.tar.gz
+
+# Compiled files
+*.so
+*.ji
+
+# Documentation and cache
+*.cache
+share/doc/julia/html/
+```

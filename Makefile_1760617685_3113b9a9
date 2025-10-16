@@ -1,0 +1,35 @@
+# C++ Makefile with build, test, and clean targets
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++11
+TARGET = app
+TEST_TARGET = test_app
+SOURCES = main.cpp
+TEST_SOURCES = test_main.cpp
+
+.PHONY: build test clean
+
+# Build target
+build: $(TARGET)
+
+$(TARGET): $(SOURCES)
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(SOURCES)
+
+# Test target
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+$(TEST_TARGET): $(TEST_SOURCES)
+	$(CXX) $(CXXFLAGS) -o $(TEST_TARGET) $(TEST_SOURCES)
+
+# Clean target
+clean:
+	rm -f $(TARGET) $(TEST_TARGET) *.o
+
+# Help target to show available commands
+help:
+	@echo "Available targets:"
+	@echo "  build  - Compile the application"
+	@echo "  test   - Run tests"
+	@echo "  clean  - Remove built files"
+	@echo "  help   - Show this help message"

@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored since the added files are source code files (.m files) and no build artifacts, dependencies, or temporary files are present in the changes.

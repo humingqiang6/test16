@@ -1,24 +1,38 @@
 ```
-# Serverless framework
-.serverless/
-.serverless_plugins/
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-# Environment variables
+# MATLAB specific
+*.mat
+*.fig
+*.log
+*.tmp
+
+# Dependencies and build directories
+mexw*
+*.mex*
+build/
+dist/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Dependencies
-node_modules/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE
-.vscode/
-.idea/
 ```

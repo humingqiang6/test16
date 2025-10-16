@@ -1,1 +1,1 @@
-Nothing should be ignored in this case. The added file 'sine_wave_script.m' is a source code file (MATLAB/Octave script) and does not fall into any of the categories that should be ignored according to the rules provided.
+(recipe_curl.rb is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)

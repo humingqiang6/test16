@@ -1,17 +1,44 @@
 ```
-# Temporary files
+# Docker-related
+Dockerfile_*.pyc
 *.tmp
-*.temp
-
-# Log files
 *.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.out
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
+coverage/
+htmlcov/
+*.tar
+*.gz
+*.zip
+*.rar
+*.7z
 ```

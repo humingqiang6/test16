@@ -1,14 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Erlang/OTP
-*.beam
-*.app
-*.app.src
-ebin/
-deps/
-.erlang.cookie
-```
+(recipe_random.rb is a source code file, so no .gitignore rules needed)

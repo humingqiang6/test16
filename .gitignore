@@ -1,39 +1,18 @@
 ```
-# Swift build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
-*.o
-*.dylib
-*.so
-*.a
-
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.playground/
-xcuserdata/
-DerivedData/
-
-# Build directories
-build/
-.debug/
-.release/
-
-# Temporary files
+# SQL build artifacts and temp files
 *.tmp
-*.temp
 *.log
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.
+*.env.*
 
-# Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

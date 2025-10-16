@@ -1,22 +1,13 @@
 ```
-# Compiled Haskell files
-*.hi
+# Compiled and build artifacts
 *.o
-*.dyn_hi
-*.dyn_o
-
-# Haskell build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.prof
-*.vix
-*.tix
+*.obj
+*.out
 
 # Dependencies
-.stack-work/
-.hie/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -26,7 +17,7 @@ cabal-dev/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/

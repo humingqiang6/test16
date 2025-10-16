@@ -1,57 +1,67 @@
-```fsharp
-# F# specific
-*.fsproj.user
-*.fsi
-*.fsx
-*.fsscript
-
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.dylib
-*.o
-*.obj
-*.out
-bin/
-obj/
-out/
-
-# Dependencies
-packages/
-.paket/
- paket-files/
-
-# Logs and temp files
-*.log
+```
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-*.userprefs
-*.useros
-*.userprefs.user
-*.useros.user
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.out
 
-# Coverage
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Build output
-dist/
-build/
-target/
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```

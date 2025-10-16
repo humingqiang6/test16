@@ -1,31 +1,29 @@
 ```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.scala_bak
+*.sc_bak
+
+# Dependencies
+lib_managed/
+project/
+target/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
 ```

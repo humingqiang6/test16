@@ -1,1 +1,25 @@
-Nothing should be ignored in this case, as the added file `get_user_info.ps1` is a PowerShell script file which is source code and should be tracked in version control. The change list contains only a source file with no build artifacts, dependencies, or temporary files that would require ignoring.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```

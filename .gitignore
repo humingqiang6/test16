@@ -1,31 +1,65 @@
 ```
-# Puppet related
-**/modules/
-**/pkg/
-**/spec/fixtures/modules/
-**/.tmp/
-**/.bundle/
-**/Gemfile.lock
+# Vue.js project
+*.vue.d.ts
 
-# Common ignores
+# Dependencies
+node_modules/
+
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-*.out
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editor
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Compiled and binary
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System
 .DS_Store
 Thumbs.db
 

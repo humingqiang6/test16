@@ -1,45 +1,41 @@
 ```
-# Unity-specific ignores
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-*.sln
-*.user
-*.userprefs
-*.pidb
-*.meta
-*.unityproj
-*.unitypackage
-[Tt]humb.db
-[Tt]humbnails/
-*.DS_Store
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Compiled and build artifacts
-*.dll
-*.exe
-*.pdb
-*.mdb
-*.pidb
-*.cmake
-*.cmake.*
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Dependencies
-Packages/
-ProjectSettings/
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.Python
 ```

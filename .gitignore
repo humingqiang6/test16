@@ -1,22 +1,20 @@
 ```
 # Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
+*.o
 *.obj
-*.out
-*.class
-*.pyc
-__pycache__/
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.p_o
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-*
+.cabal/
+.stack-work/
 
 # Logs and temp files
 *.log
@@ -27,44 +25,7 @@ venv/
 .vscode/
 .idea/
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System files
+.DS_Store
+Thumbs.db
 ```

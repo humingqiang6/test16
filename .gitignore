@@ -1,30 +1,15 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-
 # Dependencies
-cpanfile/
-local/
+node_modules/
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Package manager
+package-lock.json
 ```

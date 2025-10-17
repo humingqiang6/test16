@@ -1,39 +1,45 @@
 ```
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+dist/
+build/
+out/
+lib/
+temp/
+tmp/
 
 # Dependencies
-.venv/
-venv/
+node_modules/
+jspm_packages/
 
 # Logs and temp files
 *.log
 *.tmp
+*.temp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+.nyc_output/
 ```

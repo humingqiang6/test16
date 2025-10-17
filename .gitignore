@@ -1,4 +1,10 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+hello
+Makefile_comp_*
 ```

@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file is a PowerShell script (.ps1) which is source code and should be tracked in version control.
+```
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Package manager
+package-lock.json
+```

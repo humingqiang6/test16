@@ -1,21 +1,4 @@
 ```
-# VBA specific ignores
-*.frx
-*.vbw
-*.cache
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+# Build system
+Makefile.project
 ```

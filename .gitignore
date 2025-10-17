@@ -1,31 +1,12 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.p_o
+# Swap output files
+swap_output_*.txt
 
-# Dependencies
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-*
-.cabal/
-.stack-work/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```

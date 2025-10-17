@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'user_recipe_12345.rb' is a source code file that should be tracked in version control.
+```
+# Temporary and generated files
+*.hcl
+"variable_$
+```

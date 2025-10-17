@@ -1,13 +1,4 @@
-```
-# Julia installation
-julia-*/
-julia.tar.gz
-
-# Compiled files
-*.so
-*.ji
-
-# Documentation and cache
-*.cache
-share/doc/julia/html/
+```bash
+# Temporary shell scripts
+*.sh
 ```

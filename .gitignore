@@ -1,75 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
+# JSON files that might be temporary or generated
+*.json
 
-# Dependencies
-dist/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Haskell
-.hie/
-.hlint/
-.cabal-sandbox/
-cabal-dev/
-*.o-boot
-*.hi-boot
-*.dyn_o
-*.dyn_hi
-*.prof
-*.aux
-*.hp
-*.eventlog
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Preserve the added JSON file if it's a specific named file
+!1d7f55658f2d9a68.json
 ```

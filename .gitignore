@@ -1,3 +1,26 @@
-(book_data.json is a source data file, not a build artifact or temporary file, so it should not be added to .gitignore)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
-(empty)
+# Dependencies
+local/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```

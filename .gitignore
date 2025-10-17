@@ -1,9 +1,48 @@
 ```
-# Julia installation
-julia-*/**
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
-*.tar.gz
 *.zip
 *.gz
 *.tar
@@ -22,97 +61,8 @@ julia-*/**
 *.Z
 *.lz
 *.lzo
+*.tar.gz
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Generated files
-*.ji
-*.so
-*.cache
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Python related (if any Python components)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-
-# Julia specific build artifacts
-*.ji
-*.so
-*.cache
-
-# Julia package manager
-.julia/
-
-# Temporary files
-*.tmp
-*~
-*.bak
-*.old
-*.orig
-
-# Build directories
-build/
-dist/
-target/
-out/
-bin/
-obj/
-
-# Dependency directories
-node_modules/
-vendor/
-deps/
-
-# Configuration and environment files
-.env
-.env.local
-.env.dev
-.env.production
-.env.test
-*.env
-*.env.*
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 ```

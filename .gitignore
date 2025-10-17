@@ -1,25 +1,95 @@
 ```
-# Compiled and build artifacts
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.ilk
+*.idb
+*.pdb
+*.dll
+*.exe
+*.obj
+*.o
+*.so
+*.a
+*.lib
+*.dylib
+*.jar
+*.war
+*.class
 *.pyc
-__pycache__/
-
-# Logs and temp files
+*.pyo
+*.pyd
+*.toc
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+.env.
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+.nox/
+.hypothesis/
+.eggs/
+.installed.cfg
+.mypy_cache/
+.pytest_cache/
+.cover/
+htmlcov/
 .DS_Store
 Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Build directories
+build/
+dist/
+target/
+.out/
+*.out
+*.bin
+*.dat
+*.hex
+*.iobj
+*.ipdb
+*.iobj
+*.ilk
+*.manifest
+*.res
+*.rsp
+*.xdc
+*.aps
+*.ncb
+*.opt
+*.plg
+*.useros
+*.userprefs
 
 # Compressed files
 *.zip

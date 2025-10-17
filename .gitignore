@@ -2,8 +2,6 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
 
 # Dependencies
 .venv/
@@ -18,7 +16,7 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -30,18 +28,13 @@ coverage/
 htmlcov/
 
 # Python specific
-*.pyc
-__pycache__/
 *.pyo
 *.pyd
-.Python
-*.so
-
-# Distribution / packaging
 .Python
 *.so
 *.egg-info/
 dist/
 build/
 *.egg
+*.eggs
 ```

@@ -1,16 +1,25 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dll
+*.dylib
 
 # Dependencies
-.venv/
-venv/
+.julia/
+deps/
+test/
 
-# Logs and temp files
+# Build artifacts
+build/
+dist/
+lib/
+bin/
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
@@ -20,24 +29,10 @@ venv/
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Backup files
-*~
-*.bak
 *.swp
+*.swo
 
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 ```

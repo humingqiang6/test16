@@ -1,15 +1,13 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
+*.o
+*.obj
+*.ali
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+lib/
+**/deps/
 
 # Logs and temp files
 *.log
@@ -19,4 +17,8 @@ nimcache/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

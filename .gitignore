@@ -1,33 +1,38 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled Java class files
+*.class
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
+# JAR files
+*.jar
 
 # Dependencies
-requirements.txt.bak
+lib/
+libs/
+jars/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build directories
+target/
+build/
+dist/
+out/
 
 # Logs
 *.log
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*.tmp
+*.temp
+*~
 ```

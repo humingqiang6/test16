@@ -1,61 +1,32 @@
 ```
-# Elixir specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
+# Database and SQL related
+*.sql
+*.db
+*.sqlite
+*.sqlite3
 
-# Environment
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# System files
+# OS specific
 .DS_Store
 Thumbs.db
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Backup files
+*~
+*.bak
+*.backup
 ```

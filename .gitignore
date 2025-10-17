@@ -1,18 +1,42 @@
 ```
-# VBA/Office files
-*.tmp
-*.log
-*.bak
-*.~*
-*.cache
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.info
+*.so
+*.dll
+*.dylib
 
-# Editor/IDE files
+# Dependencies
+julia-*/
+.JuliaProject
+.JuliaEnvironment
+
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
-*.tmp
-*.log
 
-# System files
+# System
 .DS_Store
 Thumbs.db
 ```

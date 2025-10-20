@@ -1,1 +1,19 @@
-Nothing should be ignored in this case, as the added file `test_add_function.js` is a source code file that should be tracked in version control. The change list contains only a JavaScript source file and no build artifacts, dependencies, or temporary files that would warrant adding ignore rules.
+```
+# Compiled files
+*.class
+
+# Dependencies
+target/
+lib/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# System
+.DS_Store
+Thumbs.db
+```
